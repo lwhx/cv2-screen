@@ -18,10 +18,10 @@
 
 ```bash
 # 从 GitHub 安装
-pip install git+https://github.com/yourusername/cv2-screen.git
+pip install git+https://github.com/lwhx/cv2-screen.git
 
 # 或者克隆后使用
-git clone https://github.com/yourusername/cv2-screen.git
+git clone https://github.com/lwhx/cv2-screen.git
 cd cv2-screen
 pip install -e .
 ```
